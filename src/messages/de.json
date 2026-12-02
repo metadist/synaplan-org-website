@@ -30,15 +30,18 @@
       "title": "Die KI bleibt im Amt.",
       "subtitle": "Sie sucht in Ihren Akten. Die Antwort bleibt bei Ihnen.",
       "description": "Synaplan liest Ihre Richtlinien, Entwürfe und Vorgänge und antwortet daraus. Das Modell kann bei Ihnen im Haus laufen oder in einem Rechenzentrum in Deutschland. Den Code können Sie prüfen lassen.",
-      "ctaPrimary": "Einen Vorgang ansehen",
-      "ctaSecondary": "Gespräch vereinbaren",
+      "ctaPrimary": "Gespräch vereinbaren",
+      "ctaSecondary": "Einen Vorgang ansehen",
       "badges": [
         "Offen einsehbar",
         "Daten bleiben bei Ihnen",
         "Eigenes Haus oder Deutschland",
         "Sie können wechseln"
       ],
-      "flagsNote": "Die Flagge der Schweiz steht für die Synaplan Schweiz GmbH. Die gehostete Plattform steht in Deutschland."
+      "flagsNote": "Die Flagge der Schweiz steht für die Synaplan Schweiz GmbH. Die gehostete Plattform steht in Deutschland.",
+      "euAddress": "Für Verwaltungen in Deutschland und der EU",
+      "chAddress": "Für Verwaltungen in der Schweiz",
+      "chCta": "Ansprechpartner in der Schweiz"
     },
     "chain": {
       "kicker": "Wenn Sie weiterlesen",

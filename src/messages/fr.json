@@ -30,15 +30,18 @@
       "title": "L'IA reste dans vos locaux.",
       "subtitle": "Elle cherche dans vos dossiers. La réponse reste chez vous.",
       "description": "Synaplan lit vos directives, vos brouillons et vos dossiers et répond à partir d'eux. Le modèle peut tourner dans vos locaux ou dans un centre de données en Allemagne. Vous pouvez faire relire le code.",
-      "ctaPrimary": "Voir une matinée de travail",
-      "ctaSecondary": "Prendre rendez-vous",
+      "ctaPrimary": "Prendre rendez-vous",
+      "ctaSecondary": "Voir une matinée de travail",
       "badges": [
         "Ouvert à la lecture",
         "Vos données restent chez vous",
         "Vos locaux ou l'Allemagne",
         "Vous pouvez changer"
       ],
-      "flagsNote": "Le drapeau suisse représente la Synaplan Schweiz GmbH. La plateforme hébergée est en Allemagne."
+      "flagsNote": "Le drapeau suisse représente la Synaplan Schweiz GmbH. La plateforme hébergée est en Allemagne.",
+      "euAddress": "Pour les administrations en Allemagne et dans l'UE",
+      "chAddress": "Pour les administrations en Suisse",
+      "chCta": "Votre contact en Suisse"
     },
     "chain": {
       "kicker": "Si vous voulez continuer",

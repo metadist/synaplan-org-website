@@ -30,15 +30,18 @@
       "title": "The AI stays in the building.",
       "subtitle": "It looks things up in your files. The answer stays with you.",
       "description": "Synaplan reads your guidelines, drafts and case files and answers from them. The model can run in your own building or in a data centre in Germany. You can have the code reviewed.",
-      "ctaPrimary": "See a working morning",
-      "ctaSecondary": "Arrange a conversation",
+      "ctaPrimary": "Arrange a conversation",
+      "ctaSecondary": "See a working morning",
       "badges": [
         "Open to inspection",
         "Your data stays with you",
         "Your building or Germany",
         "You can switch"
       ],
-      "flagsNote": "The Swiss flag stands for Synaplan Schweiz GmbH. The hosted platform runs in Germany."
+      "flagsNote": "The Swiss flag stands for Synaplan Schweiz GmbH. The hosted platform runs in Germany.",
+      "euAddress": "For public administration in Germany and the EU",
+      "chAddress": "For public administration in Switzerland",
+      "chCta": "Your contact in Switzerland"
     },
     "chain": {
       "kicker": "If you want to read on",

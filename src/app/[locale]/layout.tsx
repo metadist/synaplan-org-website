@@ -37,8 +37,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
 
-  // "Souverän by design" share card — EU + Swiss flags, brand parrot.
-  const ogAlt = "Souverän by design — synaplan.eu";
+  const ogAlt = "Die KI bleibt im Amt. — synaplan.eu";
 
   return {
     title: {
