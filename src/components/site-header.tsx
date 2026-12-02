@@ -78,14 +78,12 @@ export function SiteHeader() {
 
             <LanguageSwitcher />
 
-            <a
-              href={LINKS.web}
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/contact"
               className="btn-figma-primary hidden items-center rounded-lg px-5 py-2.5 text-sm font-semibold text-white transition-opacity hover:opacity-95 sm:inline-flex"
             >
               {t("common.discoverSynaplan")}
-            </a>
+            </Link>
 
             <button
               type="button"
@@ -126,15 +124,13 @@ export function SiteHeader() {
                   {item.label}
                 </Link>
               ))}
-              <a
-                href={LINKS.web}
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                href="/contact"
                 onClick={() => setOpen(false)}
                 className="btn-figma-primary mt-3 inline-flex items-center justify-center rounded-lg px-5 py-3 text-base font-semibold text-white"
               >
                 {t("common.discoverSynaplan")}
-              </a>
+              </Link>
             </div>
           </nav>
         </div>

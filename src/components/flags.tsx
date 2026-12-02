@@ -35,21 +35,22 @@ function SwissFlag() {
   );
 }
 
-export function Flags() {
+export function EuFlagMark() {
+  return (
+    <div className="flag-wave aspect-[3/2] w-28 overflow-hidden rounded-md shadow-lg shadow-black/15 ring-1 ring-black/5 sm:w-36" aria-hidden>
+      <EuFlag />
+    </div>
+  );
+}
+
+export function SwissFlagMark() {
   return (
     <div
-      className="flag-float flex items-center justify-center gap-5 sm:gap-7"
+      className="flag-wave aspect-square w-20 overflow-hidden rounded-md shadow-lg shadow-black/15 ring-1 ring-black/5 sm:w-24"
+      style={{ animationDelay: "-2s" }}
       aria-hidden
     >
-      <div className="flag-wave aspect-[3/2] w-28 overflow-hidden rounded-md shadow-lg shadow-black/15 ring-1 ring-black/5 sm:w-36">
-        <EuFlag />
-      </div>
-      <div
-        className="flag-wave aspect-square w-20 overflow-hidden rounded-md shadow-lg shadow-black/15 ring-1 ring-black/5 sm:w-24"
-        style={{ animationDelay: "-2s" }}
-      >
-        <SwissFlag />
-      </div>
+      <SwissFlag />
     </div>
   );
 }

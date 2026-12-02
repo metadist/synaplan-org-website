@@ -40,8 +40,8 @@ const EU_BLUE = '#003399'
 const EU_GOLD = '#ffcc00'
 const CH_RED = '#d52b1e'
 
-const TITLE = 'Souverän by design'
-const SUBTITLE = 'Open Source von der KI bis zum Browser'
+const TITLE = 'Die KI bleibt im Amt.'
+const SUBTITLE = 'Sie sucht in Ihren Akten. Die Antwort bleibt bei Ihnen.'
 const DOMAIN = 'synaplan.eu'
 
 // Parrot glyph lifted from public/synaplan_logo.svg (bbox ≈ 0..25 × 0.5..32.5).
@@ -120,8 +120,8 @@ function card(W, H) {
     euFlag(flagsX, flagsTop, euW, euH, 18) +
     swissFlag(flagsX + euW + gap, flagsTop, chS, 18)
 
-  const titleSize = square ? 104 : 96
-  const subSize = square ? 40 : 38
+  const titleSize = square ? 78 : 64
+  const subSize = square ? 32 : 26
   const titleY = cy + (square ? 70 : 34)
   const subY = titleY + (square ? 86 : 76)
 

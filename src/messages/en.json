@@ -8,11 +8,11 @@
     "wipeConfirm": "This site wants to delete all domain cookies and clear the page cache. Please confirm!"
   },
   "meta": {
-    "title": "Synaplan – Digitally sovereign AI for public administration",
-    "description": "The open source software Synaplan enables public administration to use AI in a digitally sovereign way and to integrate it into openDesk."
+    "title": "Synaplan – AI for public administration, on your premises",
+    "description": "Synaplan reads guidelines, drafts and case files and answers from them. In your own building or in a data centre in Germany. The code is open."
   },
   "common": {
-    "discoverSynaplan": "Discover Synaplan",
+    "discoverSynaplan": "Arrange a conversation",
     "contactUs": "Get in touch",
     "readDocs": "Read the docs"
   },
@@ -27,228 +27,273 @@
   },
   "home": {
     "hero": {
-      "title": "Sovereign by design",
-      "subtitle": "Open source — from the AI to the browser",
-      "description": "The open source software Synaplan enables public administration to use AI in a digitally sovereign way — on-premises, GDPR-compliant, and integrated into openDesk.",
-      "ctaPrimary": "Why sovereignty?",
-      "ctaSecondary": "Try Synaplan",
-      "badges": ["Open source", "GDPR-compliant", "On-premises & EU cloud", "No vendor lock-in"]
+      "title": "The AI stays in the building.",
+      "subtitle": "It looks things up in your files. The answer stays with you.",
+      "description": "Synaplan reads your guidelines, drafts and case files and answers from them. The model can run in your own building or in a data centre in Germany. You can have the code reviewed.",
+      "ctaPrimary": "Arrange a conversation",
+      "ctaSecondary": "See a working morning",
+      "badges": [
+        "Open to inspection",
+        "Your data stays with you",
+        "Your building or Germany",
+        "You can switch"
+      ],
+      "flagsNote": "The Swiss flag stands for Synaplan Schweiz GmbH. The hosted platform runs in Germany.",
+      "euAddress": "For public administration in Germany and the EU",
+      "chAddress": "For public administration in Switzerland",
+      "chCta": "Your contact in Switzerland"
     },
     "chain": {
-      "kicker": "Our line of reasoning",
-      "title": "Three steps to digital sovereignty",
-      "lead": "From the problem, to the open source answer, to practical integration into your existing public-sector IT."
+      "kicker": "If you want to read on",
+      "title": "Three pages, one after the other",
+      "lead": "First, why it matters. Then, how the criteria are met. Then, where people meet the AI."
     },
     "pillars": [
       {
-        "title": "Digital sovereignty",
-        "text": "Why using non-European cloud and AI services creates concrete risks — and what sovereignty means for public administration.",
+        "title": "Why it matters",
+        "text": "Many services sit with providers outside Europe. Then someone else has a say in who can see the data.",
         "href": "/sovereignty",
-        "cta": "Understand the risks"
+        "cta": "Read the risks"
       },
       {
-        "title": "Open source strategy",
-        "text": "How Synaplan meets the five ZenDiS criteria for digital sovereignty through consistent open source development.",
+        "title": "How the criteria are met",
+        "text": "Five ZenDiS requirements, each with the sentence that says what it means for your office.",
         "href": "/open-source",
-        "cta": "See the criteria"
+        "cta": "Read the criteria"
       },
       {
-        "title": "Integrations",
-        "text": "From Outlook via openDesk, Nextcloud and OpenCloud all the way to your own cluster — sovereignty across the entire stack.",
+        "title": "Where people meet it",
+        "text": "In Outlook, in openDesk, in Nextcloud or OpenCloud. The files stay where they are.",
         "href": "/integrations",
-        "cta": "Explore integrations"
+        "cta": "See the workplaces"
       }
     ],
-    "stack": {
-      "kicker": "Sovereignty across the entire stack",
-      "headline": "From Outlook to the cluster in your own basement — only then do you stay sovereign.",
-      "text": "Synaplan connects the familiar work environments of your staff with an AI you control entirely yourself: from the email client, through the collaboration platform, to local language models on your own hardware.",
-      "cta": "See the stack"
-    },
     "cta": {
-      "title": "Let's talk about your sovereign AI",
-      "text": "Whether a pilot project, on-premises operation, or integration into openDesk — we support public administration in the digitally sovereign use of AI."
+      "title": "Which piece of work interests you first?",
+      "text": "A pilot, running it in your own building, or connecting it to openDesk. We start from the work you already know."
+    },
+    "morning": {
+      "kicker": "One morning",
+      "title": "What the work looks like",
+      "lead": "Three situations from an office. The files stay where they are.",
+      "scenes": [
+        {
+          "title": "The passage in the text",
+          "text": "Someone puts the staff regulation next to the question and asks what applies to working from home. The answer shows the passage."
+        },
+        {
+          "title": "A draft first",
+          "text": "A reply to a resident is written as a proposal. It goes out only when someone in the office presses send."
+        },
+        {
+          "title": "The same question, two places",
+          "text": "It arrives in the inbox or in openDesk. It is the same assistant."
+        }
+      ]
+    },
+    "doors": {
+      "kicker": "Two ways in",
+      "title": "What you came for",
+      "lead": "A department wants to see the work. IT wants to know how it runs and what is documented.",
+      "items": [
+        {
+          "title": "For the department",
+          "text": "Questions against your own files, drafts that have not gone out, the same help in mail and in openDesk.",
+          "href": "/integrations",
+          "cta": "Where people already work"
+        },
+        {
+          "title": "For IT and procurement",
+          "text": "The five criteria, running it yourselves or in Germany, and the list of what we do not yet document.",
+          "href": "/open-source",
+          "cta": "Criteria and evidence"
+        }
+      ]
+    },
+    "trust": {
+      "text": "We also say what is still missing: no ISO certificate, no external penetration test.",
+      "cta": "The list is public."
     }
   },
   "sovereignty": {
     "meta": {
-      "title": "Digital sovereignty",
-      "description": "What digital sovereignty means for public administration and which risks non-European cloud and AI services entail."
+      "title": "Why the AI should stay in the building",
+      "description": "What it means when administrative data sits with a service outside Europe, and how to avoid that."
     },
     "hero": {
       "kicker": "Sovereignty",
-      "title": "Digital sovereignty for public administration",
-      "lead": "Digitalising public administration requires technology that is both powerful and meets the highest standards of security and independence."
+      "title": "Why the AI should stay in the building",
+      "lead": "Many services sit with providers outside Europe. Then someone else has a say in who can see the data."
     },
     "intro": [
-      "Artificial intelligence is becoming a fixed part of modern administrative processes. Yet many AI services run on non-European clouds — with consequences for data protection, security, and the ability to act.",
-      "The Centre for Digital Sovereignty (ZenDiS) has defined clear criteria that a digital solution must meet to offer the highest degree of digital sovereignty. Synaplan was built precisely to these standards."
+      "A guideline, a draft, a case file: that is data that should stay in the office. If the service sits somewhere else, other law often applies as well.",
+      "The Centre for Digital Sovereignty (ZenDiS) has named five risks for this. Here they are in everyday language. The mapping to the criteria is on the next page."
     ],
     "risksSection": {
       "kicker": "The risks",
-      "title": "Five risks of non-European cloud and AI services",
-      "lead": "ZenDiS describes these risks when using non-European services. With Synaplan they can be substantially reduced — without giving up technical innovation."
+      "title": "Five things that can then happen",
+      "lead": "ZenDiS describes them for services outside Europe. Synaplan is built so you can step around them."
     },
     "risks": [
       {
-        "title": "1. Extraterritorial legal access",
-        "text": "Data-protection uncertainty caused by foreign authorities accessing personal data."
+        "title": "1. An authority abroad can read along",
+        "text": "If personal data sits with a US service, the law there can require access."
       },
       {
-        "title": "2. No control over code and data",
-        "text": "Limited information security when source code and data are neither inspectable nor controllable."
+        "title": "2. You cannot see what the software does",
+        "text": "Without readable code it stays unclear where a case file goes and who else sees it."
       },
       {
-        "title": "3. Technological lock-in",
-        "text": "Inflexibility due to missing exit options and dependence on individual vendors."
+        "title": "3. Switching becomes hard",
+        "text": "With only one provider, conversations, documents and habits are difficult to take somewhere else."
       },
       {
-        "title": "4. Uncontrollable costs",
-        "text": "Rising license fees for cloud-based SaaS models with no spending cap."
+        "title": "4. The bill grows with use",
+        "text": "Licences without a ceiling are hard to plan in a budget."
       },
       {
-        "title": "5. Externally driven innovation",
-        "text": "Dependence on the proprietary development cycles of global vendors."
+        "title": "5. The roadmap comes from outside",
+        "text": "New features follow the vendor's plan, not the office's."
       }
     ],
     "next": {
-      "title": "The open source answer",
-      "text": "Synaplan addresses these risks systematically — through consistent open source development within the European ecosystem.",
-      "cta": "See the open source strategy"
+      "title": "What Synaplan does with this",
+      "text": "Each of these worries has a counterpart in the software: running it with you or in Germany, open code, models you can switch.",
+      "cta": "See what this means for you"
     }
   },
   "openSource": {
     "meta": {
-      "title": "Open source strategy",
-      "description": "How Synaplan meets the five ZenDiS criteria for digital sovereignty through open source."
+      "title": "What the criteria mean for you",
+      "description": "The five ZenDiS criteria, each with the sentence that says what it means for running it in the office."
     },
     "hero": {
       "kicker": "Open Source",
-      "title": "Sovereignty through open source",
-      "lead": "Synaplan meets the ZenDiS criteria for digital sovereignty — inspectable, adaptable, and developed in the European community."
+      "title": "What the criteria mean for you",
+      "lead": "ZenDiS wrote down five requirements. Here the everyday change comes first. Under it, the requirement as procurement needs it."
     },
     "intro": [
-      "The Centre for Digital Sovereignty (ZenDiS) has defined five requirements for a digital solution to offer the highest degree of digital sovereignty. Synaplan meets these criteria.",
-      "Here is how we put the strict ZenDiS requirements into practice."
+      "The code is open. You can have it reviewed, run a model in your own building, and choose the service provider yourself.",
+      "The five points below are the criteria of the Centre for Digital Sovereignty. The first sentence of each point is the translation into operations."
     ],
     "criteriaSection": {
-      "kicker": "The ZenDiS criteria",
-      "title": "Five criteria — five answers from Synaplan",
-      "lead": "Every ZenDiS requirement, translated into a concrete Synaplan promise."
+      "kicker": "The five criteria",
+      "title": "The consequence first, then the requirement",
+      "lead": "Anyone writing a tender finds the ZenDiS wording under each point."
     },
     "labels": {
-      "requirement": "ZenDiS requirement",
-      "promise": "Synaplan promise"
+      "requirement": "The requirement",
+      "promise": "What this means for you"
     },
     "criteria": [
       {
-        "title": "Maximum data protection: lawful and GDPR-compliant",
+        "title": "Your data stays in the office",
         "requirement": "Lawful operation without the risk of access by foreign authorities.",
-        "promise": "Synaplan can be operated fully GDPR-compliant in your own systems (on-premises) or in a secure, German cloud. Your sensitive administrative data is guaranteed to stay where it belongs — protected from access by third parties or foreign states."
+        "promise": "It runs in your own building or in a data centre in Germany. A case goes to a model outside the EU only when you switch that on for this question."
       },
       {
-        "title": "Full freedom: no vendor lock-in",
+        "title": "You can switch",
         "requirement": "Ensuring the ability to switch, to prevent dependence on individual vendors.",
-        "promise": "Synaplan relies on open standards. You can migrate data and processes at any time and keep the free choice of your IT service providers. Language models can be switched at any point — chat data, memories, and documents remain in your Synaplan instance."
+        "promise": "Models can be exchanged. Conversations and documents stay in your installation. You choose the service provider."
       },
       {
-        "title": "Absolute sovereignty: full control over your AI system",
-        "requirement": "Control and the ability to act — even in the event of outage, blocking, or a change of provider.",
-        "promise": "Synaplan is yours. Even if conditions change or external systems fail, your AI solution remains fully operational. At no point are you dependent on the infrastructure of a single vendor."
+        "title": "It keeps running when a provider fails",
+        "requirement": "Control and the ability to act — even in the event of an outage, a block, or a change of provider.",
+        "promise": "The software is yours. If an external system fails, your installation stays reachable."
       },
       {
-        "title": "Trust through transparency: inspectable source code",
-        "requirement": "Transparency and traceability of the technology, e.g. through inspectable code.",
-        "promise": "No “black box” for public administration: Synaplan's source code is available on public repositories (GitHub, Open CoDE) and how it works is fully traceable. This creates the verifiability the public sector needs."
+        "title": "The code can be read",
+        "requirement": "Transparency and traceability of the technology, for example through inspectable code.",
+        "promise": "The source code is on GitHub and Open CoDE. Your IT team or an auditor can follow what the software does."
       },
       {
-        "title": "Future-proof: developed in the European open source community",
+        "title": "You can have it adapted",
         "requirement": "The solution can be adapted and shaped by the community or your own service providers.",
-        "promise": "Synaplan grows with your requirements. As part of the European open source ecosystem, you benefit from continuous innovation and can adapt, extend, or have the solution tailored precisely by the IT service providers of your choice at any time."
+        "promise": "A service provider of your choice can extend the software. You do not wait for the next release from a single vendor."
       }
     ],
-    "conclusion": "Synaplan combines state-of-the-art artificial intelligence with the values of digital sovereignty — secure, independent, and transparent.",
+    "conclusion": "Open code, running it with you or in Germany, and the freedom to switch the model.",
     "ctaCode": "Source code on GitHub",
-    "ctaNext": "See integrations"
+    "ctaNext": "Where people already work"
   },
   "integrations": {
     "meta": {
-      "title": "Integrations",
-      "description": "From Outlook via openDesk, Nextcloud and OpenCloud to your own cluster: Synaplan integrates into the European open source ecosystem."
+      "title": "Where your people already work",
+      "description": "Outlook, openDesk, Nextcloud and OpenCloud. The files stay where they are, and the AI searches them."
     },
     "hero": {
       "kicker": "Integrations",
-      "title": "From Outlook to the cluster in your own basement",
-      "lead": "Sovereignty is not created at a single point, but across the entire technology stack — from the familiar work environment to your own hardware."
+      "title": "Where your people already work",
+      "lead": "The mail stays in Outlook. The files stay in Nextcloud or OpenCloud. The AI searches them, so nobody has to upload everything again."
     },
     "intro": [
-      "Synaplan is not an isolated tool but part of an open ecosystem. The AI can be used where your staff already work — and at the same time run entirely within your own infrastructure.",
-      "This keeps the path from the email all the way to the language model consistently in European, sovereign hands."
+      "The same help, in the place the office already knows: in the inbox, in openDesk, next to the files.",
+      "Sensitive cases can be answered on a machine in your building. For other questions you choose another model."
     ],
     "stackSection": {
-      "kicker": "The sovereign stack",
-      "title": "Sovereign end to end — layer by layer",
-      "lead": "Every layer stays under your control."
+      "kicker": "The path of a question",
+      "title": "From the mail to the answer",
+      "lead": "Each stop stays under your control."
     },
     "layers": [
       {
-        "title": "Outlook & familiar clients",
-        "text": "With the Synaplan add-in, staff use AI directly in Outlook — without leaving their familiar work environment."
+        "title": "Outlook",
+        "text": "The mail stays in Outlook. Synaplan writes the draft beside it."
       },
       {
-        "title": "openDesk — the sovereign workplace",
-        "text": "Synaplan integrates into openDesk, the sovereign workplace for public administration, bringing AI directly into daily collaboration."
+        "title": "openDesk",
+        "text": "In the workplace public administration already knows. The same help, without a second program for the day."
       },
       {
-        "title": "Nextcloud & OpenCloud",
-        "text": "Documents and knowledge from Nextcloud and OpenCloud become usable for RAG and memories — data-protection-compliant and in your hands."
+        "title": "Nextcloud and OpenCloud",
+        "text": "The files stay there. The AI searches them and shows the passage."
       },
       {
-        "title": "Synaplan core software",
-        "text": "The heart of it: RAG, memories, multi-model routing, and cost monitoring — fully inspectable as open source."
+        "title": "The software itself",
+        "text": "You can see which model answered. The code is open and can be reviewed."
       },
       {
-        "title": "Local models & your own cluster",
-        "text": "Language models run on your own GPU hardware — right down to the “cluster in your own basement”. For non-sensitive tasks, external LLM APIs can be configured as needed."
+        "title": "A model in your own building",
+        "text": "Sensitive cases can be answered on a machine you run. For other questions you can choose another model."
       }
     ],
     "partnersSection": {
-      "title": "Integrations at a glance",
-      "lead": "Synaplan is part of the European open source ecosystem."
+      "title": "The connections",
+      "lead": "Four places where a question can arrive."
     },
     "partners": [
       {
         "name": "openDesk",
-        "text": "ZenDiS's sovereign workplace — Synaplan brings AI into administrative collaboration."
+        "text": "The ZenDiS workplace. Synaplan brings the help into the collaboration the office already uses."
       },
       {
         "name": "Nextcloud",
-        "text": "Secure file storage and collaboration as a knowledge source for the AI."
+        "text": "The file store stays the file store. The AI searches it."
       },
       {
         "name": "OpenCloud",
-        "text": "European content-collaboration platform for sovereign document work."
+        "text": "The same idea for the European store: the documents stay, the search is added."
       },
       {
         "name": "Outlook",
-        "text": "AI support directly in the email client via the Synaplan add-in."
+        "text": "The draft appears beside the mail. It goes out only when someone presses send."
       }
     ],
     "next": {
-      "title": "Ready for sovereign deployment?",
-      "text": "We advise public administration on building a digitally sovereign AI landscape.",
-      "cta": "Get in touch"
+      "title": "Which piece of work should be first?",
+      "text": "Write to us about the work you want to do with the AI first.",
+      "cta": "Arrange a conversation"
     }
   },
   "contact": {
     "meta": {
       "title": "Contact & about",
-      "description": "Synaplan is the open source AI platform for digitally sovereign use in public administration. Get in touch."
+      "description": "Synaplan is the open AI for the office. Write to us about the piece of work that interests you first."
     },
     "hero": {
       "kicker": "Contact",
       "title": "About Synaplan & contact",
-      "lead": "We support public administration in the digitally sovereign use of AI."
+      "lead": "Tell us which piece of work interests you first."
     },
     "aboutTitle": "About Synaplan",
     "about": [
@@ -318,9 +363,9 @@
     "website": "Website (synaplan.com)",
     "docs": "Documentation",
     "github": "GitHub",
-    "tagline": "Open source for the digitally sovereign use of AI in public administration.",
+    "tagline": "Open software for AI in public administration. In your building or in Germany.",
     "copyright": "© {year} Synaplan · metadist",
-    "builtWith": "Sovereign by design.",
+    "builtWith": "The AI stays in the building.",
     "imprint": "Imprint",
     "trust": "Trust & evidence",
     "status": "Status"
