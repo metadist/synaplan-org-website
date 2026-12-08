@@ -368,7 +368,8 @@
     "builtWith": "L'IA reste dans vos locaux.",
     "imprint": "Mentions légales",
     "trust": "Confiance et preuves",
-    "status": "État"
+    "status": "État",
+    "osbaHint": "Membre de l'Open Source Business Alliance"
   },
   "trust": {
     "meta": {

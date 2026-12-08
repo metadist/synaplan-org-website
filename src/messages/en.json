@@ -368,7 +368,8 @@
     "builtWith": "The AI stays in the building.",
     "imprint": "Imprint",
     "trust": "Trust & evidence",
-    "status": "Status"
+    "status": "Status",
+    "osbaHint": "Member of the Open Source Business Alliance"
   },
   "trust": {
     "meta": {

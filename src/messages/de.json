@@ -368,7 +368,8 @@
     "builtWith": "Die KI bleibt im Amt.",
     "imprint": "Impressum",
     "trust": "Vertrauen & Nachweise",
-    "status": "Status"
+    "status": "Status",
+    "osbaHint": "Mitglied der Open Source Business Alliance"
   },
   "trust": {
     "meta": {
