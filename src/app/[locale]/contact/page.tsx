@@ -133,7 +133,7 @@ export default async function ContactPage({
             </p>
           </Card>
 
-          <Card>
+          <Card id="schweiz" className="scroll-mt-24">
             <div className="flex items-center gap-3">
               <CountryFlag country="ch" />
               <h3 className="text-base font-bold text-foreground">
