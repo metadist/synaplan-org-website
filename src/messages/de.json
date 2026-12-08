@@ -199,7 +199,7 @@
       {
         "title": "Es läuft weiter, wenn ein Anbieter ausfällt",
         "requirement": "Kontrolle und Handlungsfähigkeit – selbst bei Ausfall, Sperrung oder dem Wechsel von Dienstleistern.",
-        "promise": "Die Software gehört Ihnen. Fällt ein externes System aus, bleibt Ihre Installation erreichbar."
+        "promise": "Die Software gehört Ihnen. Fällt ein externes System aus, bleibt Ihre Installation erreichbar. Ein Update spielen Sie ein, wann Sie es wollen: Die Daten ziehen von selbst mit, auch wenn Sie viele Versionen überspringen. Schaltet ein Anbieter ein Modell ab, übernimmt ein Nachfolgemodell."
       },
       {
         "title": "Der Code ist nachlesbar",
