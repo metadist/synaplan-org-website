@@ -199,7 +199,7 @@
       {
         "title": "Cela continue si un fournisseur tombe",
         "requirement": "Contrôle et capacité d'action — même en cas de panne, de blocage ou de changement de prestataire.",
-        "promise": "Le logiciel vous appartient. Si un système externe tombe, votre installation reste joignable."
+        "promise": "Le logiciel vous appartient. Si un système externe tombe, votre installation reste joignable. Vous installez une mise à jour quand vous le décidez : les données suivent d'elles-mêmes, même si vous sautez de nombreuses versions. Quand un fournisseur arrête un modèle, un modèle successeur prend le relais."
       },
       {
         "title": "Le code se lit",

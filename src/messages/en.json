@@ -199,7 +199,7 @@
       {
         "title": "It keeps running when a provider fails",
         "requirement": "Control and the ability to act — even in the event of an outage, a block, or a change of provider.",
-        "promise": "The software is yours. If an external system fails, your installation stays reachable."
+        "promise": "The software is yours. If an external system fails, your installation stays reachable. You install an update when you decide to: the data moves along by itself, also when you skip many versions. When a provider switches a model off, a successor model takes over."
       },
       {
         "title": "The code can be read",
