@@ -74,12 +74,15 @@ export function SectionHeading({
 export function Card({
   children,
   className,
+  id,
 }: {
   children: ReactNode;
   className?: string;
+  id?: string;
 }) {
   return (
     <div
+      id={id}
       className={cn(
         "rounded-2xl border border-border bg-card p-6 shadow-sm sm:p-7",
         className,

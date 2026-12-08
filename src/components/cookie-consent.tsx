@@ -169,11 +169,11 @@ export function CookieConsent() {
       aria-label={t("title")}
       className="fixed inset-x-0 bottom-0 z-[100] border-t border-border bg-background/95 backdrop-blur-md"
     >
-      <div className="container-wide section-padding py-5">
-        <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+      <div className="container-wide section-padding py-3 sm:py-5">
+        <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
           <div className="max-w-3xl">
             <p className="text-sm font-semibold text-foreground">{t("title")}</p>
-            <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+            <p className="mt-1 text-sm leading-snug text-muted-foreground">
               {t("description")}{" "}
               <a
                 href={privacyPolicyUrl(locale)}
@@ -186,18 +186,18 @@ export function CookieConsent() {
             </p>
           </div>
 
-          <div className="flex shrink-0 flex-col gap-2 sm:flex-row">
+          <div className="grid grid-cols-2 gap-2 sm:flex">
             <button
               type="button"
               onClick={onDecline}
-              className="order-2 rounded-lg border border-border px-5 py-2.5 text-sm font-semibold text-foreground transition-colors hover:bg-muted sm:order-1"
+              className="order-2 rounded-lg border border-border px-3 py-2 text-sm font-semibold text-foreground transition-colors hover:bg-muted sm:order-1 sm:px-5 sm:py-2.5"
             >
               {t("decline")}
             </button>
             <button
               type="button"
               onClick={onAccept}
-              className="btn-figma-primary order-1 rounded-lg px-5 py-2.5 text-sm font-semibold text-white transition-opacity hover:opacity-95 sm:order-2"
+              className="btn-figma-primary order-1 rounded-lg px-3 py-2 text-sm font-semibold text-white transition-opacity hover:opacity-95 sm:order-2 sm:px-5 sm:py-2.5"
             >
               {t("accept")}
             </button>

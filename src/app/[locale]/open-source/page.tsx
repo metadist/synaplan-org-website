@@ -63,17 +63,12 @@ export default async function OpenSourcePage({
                 </span>
                 <h3 className="text-lg font-bold text-foreground">{c.title}</h3>
               </div>
-              <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
+              <p className="mt-4 text-sm leading-relaxed text-foreground">{c.promise}</p>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
                 <span className="font-semibold text-foreground">
                   {t("labels.requirement")}:{" "}
                 </span>
                 {c.requirement}
-              </p>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                <span className="font-semibold text-[#002c92]">
-                  {t("labels.promise")}:{" "}
-                </span>
-                {c.promise}
               </p>
             </Card>
           ))}
